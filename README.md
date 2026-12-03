@@ -23,3 +23,15 @@ See [STRUCTURE Repository Audit 001](audits/STRUCTURE_REPOSITORY_AUDIT_001.md) f
 Definitions → hypotheses → measurable properties → controlled experiments → verification → decision.
 
 Distinguish mathematical statements, computational model results, and physical claims. Do not promote exploratory outcomes to universal laws.
+
+## Foundation
+
+The assembled working foundation is maintained at:
+
+- [STRUCTURE_FOUNDATION_v0.1](foundation/STRUCTURE_FOUNDATION_v0.1.md)
+
+It reconciles existing work across SYSTEM-FOUNDATION, RELATION-LAB, CONNECTIONS, energy-conversion, COSMOS-ARCHITECTURE and the physical/domain research repositories. Source experiments remain in their original repositories; this repository provides the structural synthesis and navigation.
+
+## Research status
+
+This foundation is a source-reconciled working synthesis, not a universal theory. Evidence labels and limitations remain attached to each cited result. Promotion requires explicit operational definitions, controls, reproducibility and, for physical claims, independent physical validation.
