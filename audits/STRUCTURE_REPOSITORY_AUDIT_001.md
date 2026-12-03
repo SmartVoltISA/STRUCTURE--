@@ -87,3 +87,17 @@ Do not treat energy, mass, light, attraction, repulsion, or other physical prope
 **Current evidence status:** repository inventory and README scope verified. No structural theory or experimental result has yet been established inside this repository.
 
 **Next gate:** draft and review a versioned `STRUCTURE_FOUNDATION` specification before implementing experiments.
+
+## 7. Post-audit assembly addendum (2026-12-03)
+
+The inventory in sections 1–3 is the verified snapshot taken before the audit artifacts were added. It accurately records that the initial repository tree contained only README.md and LICENSE.
+
+After that snapshot, the following STRUCTURE-- artifacts were added and read back from GitHub:
+
+- `audits/STRUCTURE_REPOSITORY_AUDIT_001.md` — this audit.
+- `foundation/STRUCTURE_FOUNDATION_v0.1.md` — source-reconciled synthesis of existing research from the wider SmartVoltISA repository family.
+- README.md was updated to link the assembled foundation.
+
+The wider GitHub inspection found substantial pre-existing structural work outside STRUCTURE--, especially in SYSTEM-FOUNDATION, RELATION-LAB, CONNECTIONS, energy-conversion, COSMOS-ARCHITECTURE, and the physical/domain repositories. The initial statement that no research corpus existed in STRUCTURE-- remains true for the pre-assembly snapshot; it must not be read as saying that no related research existed elsewhere in GitHub.
+
+The assembled synthesis is navigational and reconciliatory. It does not replace source documents, independently reproduce every cited experiment, or promote source-local results to universal laws.
